@@ -1,5 +1,7 @@
 # Kurdish Data Collector
 
+English · [Kurmancî](README.kmr.md)
+
 Kurdish Data Collector is a Django-based platform for collecting and processing Kurdish (Kurmanji) texts from uploaded PDF documents. Submitted texts are extracted, reviewed, and stored in a managed database, then published to a Hugging Face dataset to support open Kurdish language resources.
 
 ---
