@@ -34,7 +34,7 @@ source venv/bin/activate
 
 ### 3. Girêdayiyan saz bike
 ```bash
-pip install -r requirements.txt
+pip install -r ../requirements.txt
 ```
 
 ### 4. Guhêrbarên jîngehê mîheng bike
@@ -79,4 +79,4 @@ HUGGINGFACE_TOKEN=your-huggingface-token
 ```
 
 ## Lîsans
-Di bin Lîsansa MIT de ye. Ji bo hûrguliyan li pelê [LICENSE](../LICENSE) binêre.
+Di bin Lîsansa MIT de ye. Ji bo hûrguliyan li pelê [LICENSE](LICENSE) binêre.
