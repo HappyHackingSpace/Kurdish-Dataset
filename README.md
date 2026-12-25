@@ -32,7 +32,7 @@ source venv/bin/activate
 
 ### 3. Install dependencies
 ```bash
-pip install -r requirements.txt
+pip install -r ../requirements.txt
 ```
 
 ### 4. Configure environment variables
@@ -77,4 +77,4 @@ HUGGINGFACE_TOKEN=your-huggingface-token
 ```
 
 ## License
-Licensed under the MIT License. See the [LICENSE](../LICENSE) file for details.
+Licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
